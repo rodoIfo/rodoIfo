@@ -22,13 +22,10 @@ maikol or jax
     </a>
 </p>
 
-<p align="center">
-ㅤ<img width=100 src="https://files.catbox.moe/wlusol.png" alt="stamp">
-  </p>
 
 <p align="center">
   <a href="https://github.com/komarev">
-    <img src="https://komarev.com/ghpvc/?username=jaxtoy&color=000000&label=my+fans">
+    <img src="https://komarev.com/ghpvc/?username=jaxtoy&color=838281&label=jax+fans">
   </a>
 </p>
 
