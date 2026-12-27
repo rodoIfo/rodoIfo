@@ -5,7 +5,7 @@
 
     
 <p align="center">
-maikol or jax
+maikol, daisylee or jax
 </p>
 
 <p align="center">
@@ -23,9 +23,20 @@ maikol or jax
 </p>
 
 
+<div align="center">
+<details>
+    <summary>nominations</summary>
+    <a href="https://github.com/pt-hall-of-media"> uzi doorman — pt hall of media
+    </a>
+</details>
+</div>
+
 <p align="center">
   <a href="https://github.com/komarev">
     <img src="https://komarev.com/ghpvc/?username=jaxtoy&color=838281&label=jax+fans">
   </a>
+
+
+    
 </p>
 
