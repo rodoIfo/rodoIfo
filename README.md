@@ -28,7 +28,7 @@ maikol, daisylee or jax
 <div align="center">
 <details>
     <summary>nominations</summary>
-    <a href="https://github.com/pt-hall-of-media"> uzi doorman — pt hall of media </a>ㅤ<a href="https://github.com/pt-everypony"> jax — pt-everypony
+    <a href="https://github.com/pt-hall-of-media"> uzi doorman — pt hall of media </a>ㅤ<a href="https://github.com/pt-everypony"> jax — pt-everypony</a> ㅤ<a href="https://github.com/royal-town"> jax — royal town + 's funnybunny </a>
 
 
 </details>
