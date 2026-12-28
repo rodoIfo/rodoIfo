@@ -8,6 +8,8 @@
 maikol, daisylee or jax
 </p>
 
+
+
 <p align="center">
     all art by slushie-slam on tumblr
 </p>
@@ -27,6 +29,8 @@ maikol, daisylee or jax
 <details>
     <summary>nominations</summary>
     <a href="https://github.com/pt-hall-of-media"> uzi doorman — pt hall of media </a>ㅤ<a href="https://github.com/pt-everypony"> jax — pt-everypony
+
+
 </details>
 </div>
 ㅤ
