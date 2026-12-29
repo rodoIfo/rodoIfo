@@ -25,8 +25,11 @@ maikol, daisylee or jax
 </p>
 
 
+
+
+
 <div align="center">
-<a href="https://jaxnominations.straw.page">nominations! </a>
+<a href="https://jaxnominations.straw.page">nominations! </a> ㅤ<a href="https://walloftext.co/leeroymateo">wall of text </a>
 </div>
 ㅤ
 ㅤ
